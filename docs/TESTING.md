@@ -89,7 +89,7 @@ Repeat for `/audit`.
 
 Three screenshots make this repo credible:
 
-1. `/dashboard` as an admiral, showing group badges
+1. `/dashboard` as an admin, showing group badges
 2. `/admin` returning the access denied page for an analyst
 3. `/audit` showing a denied access entry
 
